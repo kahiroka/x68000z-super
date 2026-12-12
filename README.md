@@ -50,7 +50,7 @@ The information below is provided without any guarantee.
 |39||1.8V->3.3V|
 |40||1.8V->3.3V|
 |41|GND||
-|42|GBD||
+|42|GND||
 |43||1.8V->3.3V|
 |44||1.8V->3.3V|
 |45|GND||
@@ -120,3 +120,4 @@ The information below is provided without any guarantee.
 
 # Power on sequence
 Set the enable source for the load switch to one of the 3.3V rails.
+
