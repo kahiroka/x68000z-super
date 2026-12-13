@@ -35,12 +35,12 @@ The information below is provided without any guarantee.
 |24|sd?|1.8V->3.3V|
 |25|GND||
 |26|GND||
-|27|sd1_cmd*|1.8V->3.3V|
-|28|sd0_clk*|0V|
+|27|sd1_cmd?|1.8V->3.3V|
+|28|sd0_clk?|0V|
 |29|GND||
 |30|GND||
-|31|sd1_clk*|0V|
-|32|sd0_cmd*|1.8V->3.3V|
+|31|sd1_clk?|0V|
+|32|sd0_cmd?|1.8V->3.3V|
 |33|GND||
 |34|GND||
 |35|sd?|1.8V->3.3V|
