@@ -10,53 +10,53 @@ The information below is provided without any guarantee.
 |#|name|desc|
 |-|----|----|
 |01||0V->3.3V|
-|02|VBUS|from load switch|
+|02|VBUS|from load switch vout|
 |03||0V->3.3V|
-|04|VBUS|from load switch|
+|04|VBUS|from load switch vout|
 |05||1.8V->3.3V|
-|06|VBUS|from load switch|
+|06|VBUS|from load switch vout|
 |07|GND||
-|08|VBUS|from load switch|
+|08|VBUS|from load switch vout|
 |09|GND||
-|10|VBUS|from load switch|
+|10|VBUS|from load switch vout|
 |11|GND||
-|12|VBUS|from load switch|
+|12|VBUS*|from load switch vout|
 |13|GND||
-|14|VBUS|from load switch|
+|14|VBUS|from load switch vout|
 |15|GND||
-|16|VBUS|from load switch|
+|16|VBUS|from load switch vout|
 |17|GND||
 |18|GND||
-|19||1.8V->3.3V|
-|20||1.8V->3.3V|
+|19|sd?|1.8V->3.3V|
+|20|sd?|1.8V->3.3V|
 |21|GND||
 |22|GND||
-|23||1.8V->3.3V|
-|24||1.8V->3.3V|
+|23|sd?|1.8V->3.3V|
+|24|sd?|1.8V->3.3V|
 |25|GND||
 |26|GND||
-|27||1.8V->3.3V|
-|28||0V|
+|27|sd1_cmd*|1.8V->3.3V|
+|28|sd0_clk*|0V|
 |29|GND||
 |30|GND||
-|31||0V|
-|32||1.8V->3.3V|
+|31|sd1_clk*|0V|
+|32|sd0_cmd*|1.8V->3.3V|
 |33|GND||
 |34|GND||
-|35||1.8V->3.3V|
-|36||1.8V->3.3V|
+|35|sd?|1.8V->3.3V|
+|36|sd?|1.8V->3.3V|
 |37|GND||
 |38|GND||
-|39||1.8V->3.3V|
-|40||1.8V->3.3V|
+|39|sd?|1.8V->3.3V|
+|40|sd?|1.8V->3.3V|
 |41|GND||
 |42|GND||
-|43||1.8V->3.3V|
-|44||1.8V->3.3V|
+|43|sd1_cd*|1.8V->3.3V|
+|44|sd0_cd*|1.8V->3.3V|
 |45|GND||
 |46|GND||
-|47||1.8V->3.3V|
-|48||1.8V->3.3V|
+|47|sd1_cd??|1.8V->3.3V|
+|48|sd0_cd??|1.8V->3.3V|
 |49|GND||
 |50|GND||
 |51||1.8V->3.3V|
@@ -74,10 +74,10 @@ The information below is provided without any guarantee.
 |07||0V->1.8V|
 |08|5V0|from power source|
 |09|GND||
-|10|5V0|from power source|
+|10|5V0*|from power source to load switch vin|
 |11||0V->1.8V|
-|12|5V0|from power source|
-|13|GND||
+|12|5V0*|from power source|
+|13|GND*||
 |14|5V0|from power source|
 |15||0V|
 |16|5V0|from power source|
@@ -93,13 +93,13 @@ The information below is provided without any guarantee.
 |26||0.8V->2.5V|
 |27||0V->3.3V|
 |28|GND||
-|29|i2c_clk|9bitsx4@200kbps, 20ms cycle| 
+|29|i2c_clk|9bitsx4@200kbps, 20ms cycle, led/joystick?| 
 |30||1V->3.3V|
-|31|i2c_dat|9bitsx4@200kbps, 20ms cycle|
+|31|i2c_dat|9bitsx4@200kbps, 20ms cycle, led/joystick?|
 |32|GND||
 |33||0V|
-|34|GND||
-|35|~power_sw|pull-up|
+|34|GND*||
+|35|~power_sw*|pull-up|
 |36|GND||
 |37|GND||
 |38|GND||
@@ -118,6 +118,8 @@ The information below is provided without any guarantee.
 |51||1.8V->3.3V|
 |52||1.8V->3.3V|
 
+\* Pins actually used during the test run
+
 # Power on sequence
-Set the enable source for the load switch to one of the 3.3V rails.
+TODO: Set the enable source for the load switch to one of the 3.3V rails.
 
