@@ -1,10 +1,9 @@
 # X68000Z SUPER
 
-# JIG board
-Mini PCIe full-pin breakout board, 1mm thick, ENIG finish
-
 # Pin assign
 The information below is provided without any guarantee.
+
+![MiniPCIe pin assign](images/x68000z-super-mpcie.jpg)
 
 ## Upper mini PCIe connector
 |#|name|desc|
@@ -123,3 +122,7 @@ The information below is provided without any guarantee.
 # Power on sequence
 TODO: Set the enable source for the load switch to one of the 3.3V rails.
 
+# JIG board for analysis
+[Mini PCIe full-pin breakout board](jig-board/MiniPCIe-300x515.zip), 1mm thick, ENIG finish
+
+![](images/mini-pcie-jig-board.jpg)
