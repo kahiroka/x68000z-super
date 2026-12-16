@@ -24,14 +24,15 @@ The information below is provided without any guarantee.
 |14|VBUS|from load switch vout|
 |15|GND||
 |16|VBUS|from load switch vout|
+||||
 |17|GND||
 |18|GND||
-|19|sd?|1.8V->3.3V|
-|20|sd?|1.8V->3.3V|
+|19|sd1?2|1.8V->3.3V|
+|20|sd0?1|1.8V->3.3V|
 |21|GND||
 |22|GND||
-|23|sd?|1.8V->3.3V|
-|24|sd?|1.8V->3.3V|
+|23|sd1?3|1.8V->3.3V|
+|24|sd0?0|1.8V->3.3V|
 |25|GND||
 |26|GND||
 |27|sd1_cmd?|1.8V->3.3V|
@@ -42,20 +43,20 @@ The information below is provided without any guarantee.
 |32|sd0_cmd?|1.8V->3.3V|
 |33|GND||
 |34|GND||
-|35|sd?|1.8V->3.3V|
-|36|sd?|1.8V->3.3V|
+|35|sd1?0|1.8V->3.3V|
+|36|sd0?3|1.8V->3.3V|
 |37|GND||
 |38|GND||
-|39|sd?|1.8V->3.3V|
-|40|sd?|1.8V->3.3V|
+|39|sd1?1|1.8V->3.3V|
+|40|sd0?2|1.8V->3.3V|
 |41|GND||
 |42|GND||
 |43|sd1_cd*|1.8V->3.3V|
 |44|sd0_cd*|1.8V->3.3V|
 |45|GND||
 |46|GND||
-|47|sd1_cd??|1.8V->3.3V|
-|48|sd0_cd??|1.8V->3.3V|
+|47|sd1_wp|1.8V->3.3V|
+|48|sd0_wp|1.8V->3.3V|
 |49|GND||
 |50|GND||
 |51||1.8V->3.3V|
@@ -67,20 +68,21 @@ The information below is provided without any guarantee.
 |01||0V->1.8V|
 |02|5V0|from power source|
 |03||0V->1.8V|
-|04|5V0|from power source|
+|04|5V0*|from power source to load switch vin|
 |05|GND||
 |06|5V0|from power source|
 |07||0V->1.8V|
 |08|5V0|from power source|
-|09|GND||
-|10|5V0*|from power source to load switch vin|
+|09||0V|
+|10|5V0*|from power source|
 |11||0V->1.8V|
 |12|5V0*|from power source|
 |13|GND*||
 |14|5V0|from power source|
 |15||0V|
 |16|5V0|from power source|
-|17||0V->3.3V|
+||||
+|17|*|0V->3.3V, enable for load switch|
 |18||0V|
 |19|GND||
 |20||0V|
@@ -120,7 +122,7 @@ The information below is provided without any guarantee.
 \* Pins actually used during the test run
 
 # Power on sequence
-TODO: Set the enable source for the load switch to one of the 3.3V rails.
+Set the enable source for the load switch to one of the 3.3V rails.
 
 # JIG board for analysis
 [Mini PCIe full-pin breakout board](jig-board/MiniPCIe-300x515.zip), 1mm thick, ENIG finish
