@@ -65,58 +65,58 @@ The information below is provided without any guarantee.
 ## Lower mini PCIe connector
 |#|name|desc|
 |-|----|----|
-|01||0V->1.8V|
+|01||0V->1.8V,H|
 |02|5V0|from power source|
-|03||0V->1.8V|
+|03||0V->1.8V,H|
 |04|5V0*|from power source to load switch vin|
-|05|GND||
+|05|GND*||
 |06|5V0|from power source|
-|07||0V->1.8V|
+|07||0V->1.8V,H->L@boot|
 |08|5V0|from power source|
-|09||0V|
+|09||0V->0V|
 |10|5V0*|from power source|
-|11||0V->1.8V|
+|11||0V->1.8V,H->L@boot|
 |12|5V0*|from power source|
 |13|GND*||
 |14|5V0|from power source|
-|15||0V|
+|15||0V->0V|
 |16|5V0|from power source|
 ||||
 |17|*|0V->3.3V, enable for load switch|
-|18||0V|
+|18||0V->0V|
 |19|GND||
 |20||0V|
 |21||0V|
 |22|GND||
 |23||1.8V->3.3V|
-|24||0.8V->2.5V|
+|24|usbc_d+|0.8V->2.5V->L|
 |25||0V->3.3V|
-|26||0.8V->2.5V|
-|27||0V->3.3V|
+|26|usbc_d-|0.8V->2.5V->L|
+|27||0V->3.3V,L->H@boot,for load switch?|
 |28|GND||
 |29|i2c_clk|9bitsx4@200kbps, 20ms cycle, led/joystick?| 
 |30||1V->3.3V|
 |31|i2c_dat|9bitsx4@200kbps, 20ms cycle, led/joystick?|
 |32|GND||
-|33||0V|
+|33|itx_power_sw|0V->0V|
 |34|GND*||
 |35|~power_sw*|pull-up|
 |36|GND||
 |37|GND||
 |38|GND||
-|39||0V|
-|40||0V|
+|39||0V,L->H->L@boot|
+|40||0V->0V|
 |41|GND||
-|42||0V|
+|42||0V->0V|
 |43||0V->3.3V|
 |44|GND||
-|45||0V|
+|45||0V->0V|
 |46||0V->3.3V|
-|47||1.8V|
+|47||1.8V->0V|
 |48||0V->3.3V|
-|49||1.8V->3.3|
+|49|~interrupt_sw|pull-up|
 |50||1.8V->3.3V|
-|51||1.8V->3.3V|
+|51|clock_speed_sw|L:16MHz, H:10MHz|
 |52||1.8V->3.3V|
 
 \* Pins actually used during the test run
