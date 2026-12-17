@@ -86,7 +86,7 @@ The information below is provided without any guarantee.
 |18||0V->0V|
 |19|GND||
 |20||0V|
-|21||0V|
+|21||0V,sound on|
 |22|GND||
 |23||1.8V->3.3V|
 |24|usbc_d+|0.8V->2.5V->L|
