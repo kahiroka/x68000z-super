@@ -96,7 +96,7 @@ The information below is provided without any guarantee.
 |28|GND||
 |29|i2c_clk|led/joystick?| 
 |30||1V->3.3V,power on reset?|
-|31|i2c_dat|led/joystick?<br>0x29:? on board<br>0x57: gpio expander?, 0x80:[0xff,0xf7,0x5f,0xff(R>L<bVa^),0xbf,0x1f]|
+|31|i2c_dat|led/joystick?<br>0x29:? on board<br>0x57: gpio expander?, 0x80:[0xff,0xf7,0x5f(0>0<bVa^),0xff(1>1<bVa^),0xbf,0x1f]|
 |32|GND||
 |33|itx_power_sw|0V->0V|
 |34|GND*||
