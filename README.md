@@ -51,12 +51,12 @@ The information below is provided without any guarantee.
 |40|sd0_d2*|1.8V->3.3V|
 |41|GND||
 |42|GND||
-|43|sd1_cd*|1.8V->3.3V|
+|43|sd1_cd|1.8V->3.3V|
 |44|sd0_cd*|1.8V->3.3V|
 |45|GND||
 |46|GND||
-|47|sd1_wp*|1.8V->3.3V|
-|48|sd0_wp*|1.8V->3.3V|
+|47|sd1_wp|1.8V->3.3V|
+|48|sd0_wp|1.8V->3.3V|
 |49|GND||
 |50|GND||
 |51|3V3|1.8V->3.3V|
@@ -94,9 +94,9 @@ The information below is provided without any guarantee.
 |26|usbc_d-|0.8V->2.5V->L|
 |27||0V->3.3V,L->H@boot,for load switch?|
 |28|GND||
-|29|i2c_clk|9bitsx4@200kbps, 20ms cycle, led/joystick?| 
-|30||1V->3.3V|
-|31|i2c_dat|9bitsx4@200kbps, 20ms cycle, led/joystick?|
+|29|i2c_clk|led/joystick?| 
+|30||1V->3.3V,power on reset?|
+|31|i2c_dat|led/joystick?<br>0x29:? on board<br>0x57: gpio expander?, 0x80:[0xff,0xf7,0x5f,0xff(R>L<bVa^),0xbf,0x1f]|
 |32|GND||
 |33|itx_power_sw|0V->0V|
 |34|GND*||
@@ -149,6 +149,6 @@ Set the enable source for the load switch to one of the 3.3V rails.
 |L05|GND|SiP32431 GND|
 |L12|5V0|USB-C sync controller 5V0|
 |L13|GND|USB-C sync controller GND|
-|L17|VEN|SiP32431 EN|
+|L17|3V3(VEN)|SiP32431 EN|
 |L34|GND|Toggle switch|
 |L35|~power_sw|Toggle switch|
