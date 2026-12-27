@@ -27,36 +27,36 @@ The information below is provided without any guarantee.
 ||||
 |17|GND||
 |18|GND||
-|19|sd1_d2?|1.8V->3.3V|
-|20|sd0_d1*|1.8V->3.3V|
+|19|sd1_d2?|SD1 D2?|
+|20|sd0_d1*|SD0 D1|
 |21|GND||
 |22|GND||
-|23|sd1_d3?|1.8V->3.3V|
-|24|sd0_d0*|1.8V->3.3V|
+|23|sd1_d3?|SD1 D3?|
+|24|sd0_d0*|SD0 D0|
 |25|GND||
 |26|GND||
-|27|sd1_cmd?|1.8V->3.3V|
-|28|sd0_clk*|0V|
+|27|sd1_cmd|SD1 CMD|
+|28|sd0_clk*|SD0 CLK|
 |29|GND*||
 |30|GND||
-|31|sd1_clk?|0V|
-|32|sd0_cmd*|1.8V->3.3V|
+|31|sd1_clk|SD1 CLK|
+|32|sd0_cmd*|SD0 CMD|
 |33|GND*||
 |34|GND||
-|35|sd1_d0?|1.8V->3.3V|
-|36|sd0_d3*|1.8V->3.3V|
+|35|sd1_d0?|SD1 D0?|
+|36|sd0_d3*|SD0 D3|
 |37|GND||
 |38|GND||
-|39|sd1_d1?|1.8V->3.3V|
-|40|sd0_d2*|1.8V->3.3V|
+|39|sd1_d1?|SD1 D1?|
+|40|sd0_d2*|SD0 D2|
 |41|GND||
 |42|GND||
-|43|sd1_cd|1.8V->3.3V|
-|44|sd0_cd*|1.8V->3.3V|
+|43|sd1_cd|SD1 Card Detect|
+|44|sd0_cd*|SD0 Card Detect|
 |45|GND||
 |46|GND||
-|47|sd1_wp|1.8V->3.3V|
-|48|sd0_wp|1.8V->3.3V|
+|47|sd1_wp|SD1 Write Protect|
+|48|sd0_wp|SD0 Write Protect|
 |49|GND||
 |50|GND||
 |51|3V3|1.8V->3.3V|
@@ -86,17 +86,17 @@ The information below is provided without any guarantee.
 |18||0V->0V|
 |19|GND||
 |20||0V|
-|21||0V,sound on|
+|21|sound_en|0V,sound enable|
 |22|GND||
 |23||1.8V->3.3V|
-|24|usbc_d+|0.8V->2.5V->L|
+|24|usbc_d+|usb gadget|
 |25||0V->3.3V|
-|26|usbc_d-|0.8V->2.5V->L|
+|26|usbc_d-|usb gadget|
 |27||0V->3.3V,L->H@boot,for load switch?|
 |28|GND||
 |29|i2c_clk|led/joystick?| 
 |30||1V->3.3V,power on reset?|
-|31|i2c_dat|led/joystick?<br>0x29:? on board<br>0x57: gpio expander?, 0x80:[0xff,0xf7,0x5f(0>0<bVa^),0xff(1>1<bVa^),0xbf,0x1f]|
+|31|i2c_dat|led/joystick?<br>0x29: ? on board<br>0x57: gpio expander?, 0x80:[0xff,0xf7,0x5f(0>0<bVa^),0xff(1>1<bVa^),0xbf,0x1f]|
 |32|GND||
 |33|itx_power_sw|0V->0V|
 |34|GND*||
@@ -105,9 +105,9 @@ The information below is provided without any guarantee.
 |37|GND||
 |38|GND||
 |39||0V,L->H->L@boot|
-|40||0V->0V|
+|40|usb d+|to ch334 usb hub?, 2 port, dac, scsi?|
 |41|GND||
-|42||0V->0V|
+|42|usb d-|to ch334 usb hub?, 2 port, dac, scsi?|
 |43||0V->3.3V|
 |44|GND||
 |45||0V->0V|
