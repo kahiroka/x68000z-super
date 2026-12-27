@@ -155,11 +155,11 @@ Set the enable source for the load switch to one of the 3.3V rails.
 
 # Front panel
 ## Left
-|#|name|Desc|
+|#|name|desc|
 |-|----|----|
 |01|~sd1_acc_green|0V->3.3V|
 |02|~sd1_acc_red|0V->3.3V|
-|03|~sd0_acc_greed|0V->3.3V|
+|03|~sd0_acc_green|0V->3.3V|
 |04|~sd0_acc_red|0V->3.3V|
 |05|GND||
 |06|3V3||
@@ -171,7 +171,7 @@ Set the enable source for the load switch to one of the 3.3V rails.
 |12|~sd0_eject_red|0V->3.3V|
 
 ## Right
-|#|name|Desc|
+|#|name|desc|
 |-|----|----|
 |01|~timer_green|0V->3.3V|
 |02|~timer_red|0V->3.3V|
