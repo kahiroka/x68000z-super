@@ -8,9 +8,9 @@ The information below is provided without any guarantee.
 ## Upper mini PCIe connector
 |#|name|desc|
 |-|----|----|
-|01||0V->3.3V|
+|01|3V3|0V->3.3V|
 |02|VBUS|from load switch vout|
-|03||0V->3.3V|
+|03|3V3|0V->3.3V|
 |04|VBUS|from load switch vout|
 |05||1.8V->3.3V|
 |06|VBUS|from load switch vout|
@@ -96,7 +96,7 @@ The information below is provided without any guarantee.
 |28|GND||
 |29|i2c_clk|led/joystick?| 
 |30||1V->3.3V,power on reset?|
-|31|i2c_dat|led/joystick?<br>0x29: ? on board<br>0x57: gpio expander?, 0x80:[0xff,0xf7,0x5f(0>0<bVa^),0xff(1>1<bVa^),0xbf,0x1f]|
+|31|i2c_dat|led/joystick?<br>0x29: ? on board<br>0x57: gpio expander?, 0x80:[0xff(111?11ee),0xf7,0x5f(0>0<bVa^),0xff(1>?<bVa^),0xbf,0x1f]|
 |32|GND||
 |33|itx_power_sw|0V->0V|
 |34|GND*||
@@ -105,9 +105,9 @@ The information below is provided without any guarantee.
 |37|GND||
 |38|GND||
 |39||0V,L->H->L@boot|
-|40|usb d+|to ch334 usb hub?, 2 port, dac, scsi?|
+|40|usb_d+|to ch334 usb hub?, 2 port, dac, scsi?|
 |41|GND||
-|42|usb d-|to ch334 usb hub?, 2 port, dac, scsi?|
+|42|usb_d-|to ch334 usb hub?, 2 port, dac, scsi?|
 |43||0V->3.3V|
 |44|GND||
 |45||0V->0V|
@@ -147,8 +147,41 @@ Set the enable source for the load switch to one of the 3.3V rails.
 |U52|3V3|SD VDD|
 |L04|5V0|SiP32431 VIN|
 |L05|GND|SiP32431 GND|
-|L12|5V0|USB-C sync controller 5V0|
+|L12|5V0|USB-C sync controller +5V|
 |L13|GND|USB-C sync controller GND|
 |L17|3V3(VEN)|SiP32431 EN|
 |L34|GND|Toggle switch|
 |L35|~power_sw|Toggle switch|
+
+# Front panel
+## Left
+|#|name|Desc|
+|-|----|----|
+|01|~sd1_acc_green|0V->3.3V|
+|02|~sd1_acc_red|0V->3.3V|
+|03|~sd0_acc_greed|0V->3.3V|
+|04|~sd0_acc_red|0V->3.3V|
+|05|GND||
+|06|3V3||
+|07|~eject0_sw|0V->3.3V|
+|08|~eject1_sw|0V->3.3V|
+|09|~sd1_eject_green|0V->3.3V|
+|10|~sd1_eject_red|0V->3.3V|
+|11|~sd0_eject_green|0V->3.3V|
+|12|~sd0_eject_red|0V->3.3V|
+
+## Right
+|#|name|Desc|
+|-|----|----|
+|01|~timer_green|0V->3.3V|
+|02|~timer_red|0V->3.3V|
+|03|~10mhz_green|0V->3.3V|
+|04|10mhz_red|5V->0V|
+|05|GND||
+|06|3V3|0V->3.3V|
+|07|~hdd_green|0V->3.3V|
+|08|~hdd_red|0V->3.3V|
+|09|GND||
+|10|GND||
+|11|~16mhz_green|0V|
+|12|16mhz_red|5V->0V|
