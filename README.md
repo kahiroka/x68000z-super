@@ -154,6 +154,8 @@ Set the enable source for the load switch to one of the 3.3V rails.
 |L35|~power_sw|Toggle switch|
 
 # Front panel
+![](images/front-panel-contact.jpg)
+
 ## Left
 |#|name|desc|
 |-|----|----|
